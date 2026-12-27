@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.0.1] - 2026-12-26
+
+### Fixed
+
+- Resolved `NU1202` compatibility error for `net9.0` by pinning `Npgsql` to `10.0.3` for `net9.0` and `11.0.0` for `net10.0`/`net11.0`.
+- Resolved `net9.0` target framework support warnings by pinning `System.Text.Json`, `Microsoft.Bcl.Cryptography`, and `System.Security.Cryptography.Pkcs` to `$(Net10Version)` (`10.0.16`) for `net9.0`.
+
+### Changed
+
+- Added `Net11Version` (`11.0.1`) property in `Directory.Packages.props` and grouped framework-specific package versions into separate conditional `ItemGroup` blocks.
+
 ## [4.0.0] - 2026-11-12
 
 ### Added
