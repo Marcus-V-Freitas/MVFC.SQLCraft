@@ -243,6 +243,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Build pipeline via Cake (`build.cake`)
 - `IDatabaseLogger` for query logging
 
+[4.0.1]: https://github.com/Marcus-V-Freitas/MVFC.SQLCraft/compare/v4.0.0...v4.0.1
+[4.0.0]: https://github.com/Marcus-V-Freitas/MVFC.SQLCraft/compare/v3.1.4...v4.0.0
 [3.1.4]: https://github.com/Marcus-V-Freitas/MVFC.SQLCraft/compare/v3.1.3...v3.1.4
 [3.1.3]: https://github.com/Marcus-V-Freitas/MVFC.SQLCraft/compare/v3.1.2...v3.1.3
 [3.1.2]: https://github.com/Marcus-V-Freitas/MVFC.SQLCraft/compare/v3.1.1...v3.1.2
